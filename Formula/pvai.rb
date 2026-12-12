@@ -1,8 +1,8 @@
 class Pvai < Formula
   desc "Make Claude Code and Codex sessions reachable for the PhiVoice AI app"
   homepage "https://github.com/Phisys-Ltd/pvai"
-  url "https://github.com/Phisys-Ltd/pvai/archive/refs/tags/v0.10.2.tar.gz"
-  sha256 "cfe2f243aaab8f2906e8b5eb366863687a03b16b5960c5c322d67415948bd877"
+  url "https://github.com/Phisys-Ltd/pvai/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "fb97a8a2362e632a6dee1d13797d67dbd49d41add20385d77da7e98a99a19f7e"
   license all_of: ["Apache-2.0", "MIT"]
   head "https://github.com/Phisys-Ltd/pvai.git", branch: "main"
 
